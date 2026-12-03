@@ -35,7 +35,7 @@ builds on documented prior art: [`docs/WORKFLOW.md`](docs/WORKFLOW.md).
 See [`docs/INSTALL.md`](docs/INSTALL.md) for full setup. Quick version:
 
 ```bash
-git clone https://github.com/<your-username>/kage.git
+git clone https://github.com/mukuanjunior/kage.git
 cd kage
 pip install -r requirements.txt --break-system-packages
 ```
