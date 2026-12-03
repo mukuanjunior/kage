@@ -1,0 +1,4 @@
+frida>=16.0.0
+frida-tools>=12.0.0
+capstone>=5.0.0
+requests>=2.31.0
