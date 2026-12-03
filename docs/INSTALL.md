@@ -15,7 +15,7 @@ Python/Node tooling runs) and a **rooted Android device or emulator**
 ### Install
 
 ```bash
-git clone https://github.com/<your-username>/kage.git
+git clone https://github.com/mukuanjunior/kage.git
 cd kage
 pip install -r requirements.txt --break-system-packages
 ```
